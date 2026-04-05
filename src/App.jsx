@@ -79,8 +79,8 @@ export default function App() {
   };
 
   return (
-    <div className="app-wrapper">
-      {/* Mobile sidebar overlay */}
+    <div className={`app-wrapper${sidebarOpen ? ' sidebar-open' : ''}`}>
+      {/* Sidebar overlay — visible on mobile, hidden via CSS on desktop */}
       {sidebarOpen && (
         <div className="sidebar-overlay" onClick={() => setSidebarOpen(false)} />
       )}

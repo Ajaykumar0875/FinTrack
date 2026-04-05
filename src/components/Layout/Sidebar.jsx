@@ -23,7 +23,7 @@ export default function Sidebar() {
 
   const handleNav = (id) => {
     setActivePage(id);
-    setSidebarOpen(false);
+    if (window.innerWidth <= 900) setSidebarOpen(false);
   };
 
   const pct = Math.min(Math.max(savingsRate, 0), 100);
@@ -61,8 +61,8 @@ export default function Sidebar() {
 
         <div style={{ padding: '8px 6px' }}>
           <div style={{
-            background: 'rgba(99,102,241,0.08)',
-            border: '1px solid rgba(99,102,241,0.2)',
+            background: 'rgba(34,255,68,0.07)',
+            border: '1px solid rgba(34,255,68,0.2)',
             borderRadius: 'var(--radius-md)',
             padding: '14px',
           }}>
